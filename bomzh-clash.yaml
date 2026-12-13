@@ -1,20 +1,41 @@
 proxies:
-- name: '🇪🇬[Bomzh]Egypt #1'
+- name: '🇫🇮[Bomzh]Finland #1'
   type: vless
-  server: 104.17.3.81
-  port: 80
-  uuid: fdd8f4d0-4500-11ef-8227-1577c1651679
+  server: 37.139.40.128
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
   udp: true
+  tls: true
+  servername: notes128.gazette.help
+  client-fingerprint: android
+  alpn:
+  - http/1.1
   network: ws
   ws-opts:
-    path: /%2Fworryfree
+    path: /api/notes/v128-fi
     headers:
-      Host: sg-vless-ws.bypass.id
-- name: '🇫🇮[Bomzh]Finland #1'
+      Host: notes128.gazette.help
+- name: '🇫🇮[Bomzh]Finland #2'
+  type: vless
+  server: 185.178.208.167
+  port: 443
+  uuid: 3ce026b2-c1d9-0001-be8a-d25135c1fabd
+  udp: true
+  tls: true
+  servername: bioton-trade.ru
+  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
+- name: '🇫🇮[Bomzh]Finland #3'
   type: vless
   server: api.14887277.xyz
   port: 443
-  uuid: 3c079a38-efea-0001-812c-a9f83908ca1e
+  uuid: 00000000-0000-0001-0000-000000000000
   udp: true
   tls: true
   servername: bioton-trade.ru
@@ -26,15 +47,15 @@ proxies:
     path: /session-ws
     headers:
       Host: fade.api.14887277.xyz
-- name: '🇫🇮[Bomzh]Finland #2'
+- name: '🇫🇮[Bomzh]Finland #4'
   type: vless
-  server: 185.178.208.167
+  server: api.14887277.xyz
   port: 443
-  uuid: 22d00afb-5cfd-0001-b0f1-f5905bd9b6af
+  uuid: 0e0f0095-5b7c-0001-93db-6091f27cb631
   udp: true
   tls: true
   servername: bioton-trade.ru
-  client-fingerprint: android
+  client-fingerprint: chrome
   alpn:
   - http/1.1
   network: ws
@@ -42,7 +63,55 @@ proxies:
     path: /session-ws
     headers:
       Host: fade.api.14887277.xyz
-- name: '🇫🇮[Bomzh]Finland #3'
+- name: '🇫🇮[Bomzh]Finland #5'
+  type: vless
+  server: 185.178.208.167
+  port: 443
+  uuid: 4c6aeec7-fe62-0001-a071-9574ec342097
+  udp: true
+  tls: true
+  servername: bioton-trade.ru
+  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
+- name: '🇫🇮[Bomzh]Finland #6'
+  type: vless
+  server: 185.178.208.167
+  port: 443
+  uuid: c494df2c-3d43-0001-9c33-e6fcd2adfc69
+  udp: true
+  tls: true
+  servername: bioton-trade.ru
+  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
+- name: '🇫🇮[Bomzh]Finland #7'
+  type: vless
+  server: 185.178.208.167
+  port: 443
+  uuid: a1ac39b6-a45e-0001-8f7d-c81b82e88e5d
+  udp: true
+  tls: true
+  servername: bioton-trade.ru
+  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
+- name: '🇫🇮[Bomzh]Finland #8'
   type: vless
   server: 185.178.208.167
   port: 443
@@ -58,25 +127,11 @@ proxies:
     path: /session-ws
     headers:
       Host: fade.api.14887277.xyz
-- name: '🇫🇮[Bomzh]Finland #4'
+- name: '🇫🇮[Bomzh]Finland #9'
   type: vless
   server: 185.178.208.167
   port: 443
-  uuid: b647a7d8-fb99-0001-ae05-0de9add22423
-  udp: true
-  tls: true
-  servername: bioton-trade.ru
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
-- name: '🇫🇮[Bomzh]Finland #5'
-  type: vless
-  server: 185.178.208.167
-  port: 443
-  uuid: f30420d0-445e-0001-b76f-77b39af5331f
+  uuid: c9167e7e-44b0-0001-a5ac-8b81c95bef6e
   udp: true
   tls: true
   servername: bioton-trade.ru
@@ -89,68 +144,57 @@ proxies:
     headers:
       Host: fade.api.14887277.xyz
 - name: '🇩🇪[Bomzh]Germany #1'
-  type: vless
-  server: 24c-48cf-8-de-d.vitaminp.ir
-  port: 443
-  uuid: 109fe686-024c-48cf-8f74-6a8e938a0464
-  udp: true
-  flow: xtls-rprx-vision-udp443
-  tls: true
-  servername: 24c-48cf-8-de-d.vitaminp.ir
-  client-fingerprint: chrome
-- name: '🇩🇪[Bomzh]Germany #2'
-  type: vless
-  server: c624e4g.de22.hopnode.icu
-  port: 443
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  udp: true
-  tls: true
-  servername: c624e4g.de22.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: qZIL43kCkh-WichXervj5xEtf9lvA6b3h_QnEajANAg
-    short-id: c65dcdc7948e0259
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 475640fa45ba
-- name: '🇩🇪[Bomzh]Germany #3'
   type: ss
   server: 108.131.68.131
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #4'
+- name: '🇩🇪[Bomzh]Germany #2'
   type: ss
   server: 35.177.221.187
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #5'
+- name: '🇩🇪[Bomzh]Germany #3'
   type: ss
   server: 13.38.75.169
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #6'
+- name: '🇩🇪[Bomzh]Germany #4'
+  type: ss
+  server: 34.245.34.67
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- name: '🇩🇪[Bomzh]Germany #5'
   type: ss
   server: 63.35.163.200
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #7'
+- name: '🇩🇪[Bomzh]Germany #6'
   type: ss
   server: 13.37.225.213
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #8'
+- name: '🇩🇪[Bomzh]Germany #7'
   type: ss
   server: 15.188.127.5
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+- name: '🇩🇪[Bomzh]Germany #8'
+  type: ss
+  server: 15.237.126.35
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
@@ -199,14 +243,14 @@ proxies:
   udp: true
 - name: '🇩🇪[Bomzh]Germany #15'
   type: ss
-  server: 54.194.37.36
+  server: 54.217.5.171
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
 - name: '🇩🇪[Bomzh]Germany #16'
   type: ss
-  server: 54.217.5.171
+  server: 54.247.223.133
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
@@ -217,15 +261,35 @@ proxies:
   port: 29935
   uuid: 6f68a935-9741-4c8a-a776-7552b5c44382
   udp: true
+- name: '🇮🇩[Bomzh]Indonesia #1'
+  type: trojan
+  server: 170.114.45.6
+  port: 443
+  password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
+  udp: true
+  sni: support.nathaya.web.id
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /trojan-ws
+    headers:
+      Host: id2.nathaya.web.id
+- name: '🇮🇪[Bomzh]Ireland #1'
+  type: ss
+  server: 54.194.37.36
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
 - name: '🇳🇱[Bomzh]Netherlands #1'
   type: vless
-  server: 185.178.208.167
+  server: api.14887277.xyz
   port: 443
-  uuid: 56ec9c00-e986-0001-a896-2c0bd729f648
+  uuid: 3862f6fd-18a5-0001-bffe-391bba363eb5
   udp: true
   tls: true
   servername: bioton-trade.ru
-  client-fingerprint: edge
+  client-fingerprint: chrome
   alpn:
   - http/1.1
   network: ws
@@ -235,17 +299,20 @@ proxies:
       Host: fade.api.14887277.xyz
 - name: '🇳🇱[Bomzh]Netherlands #2'
   type: vless
-  server: 196.196.148.201
+  server: api.14887277.xyz
   port: 443
-  uuid: 9542bb53-b895-4cda-85a2-511fe030f965
+  uuid: 885111bf-fe71-0001-9aad-21f958c39699
   udp: true
-  flow: xtls-rprx-vision-udp443
   tls: true
-  servername: cdn-vega.gtunnel.co
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: -JM-DQLyI1itRyistd_mEQ-7MCMovRetWWZEiuokpUE
-    short-id: 91194bb33ed513f9
+  servername: bioton-trade.ru
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
 - name: '🇳🇱[Bomzh]Netherlands #3'
   type: vless
   server: 185.178.208.167
@@ -262,15 +329,27 @@ proxies:
     path: /session-ws
     headers:
       Host: fade.api.14887277.xyz
-- name: '🇳🇱[Bomzh]Netherlands #4'
+- name: '🇵🇱[Bomzh]Poland #1'
+  type: vless
+  server: 152.234.239.150
+  port: 443
+  uuid: 55d94e9d-f4d7-4aa7-a5c5-3119df1f5bf8
+  udp: true
+  tls: true
+  servername: fenjournal.novacelestia.live
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.pl.wifi.v1
+- name: '🇵🇱[Bomzh]Poland #2'
   type: vless
   server: 185.178.208.167
   port: 443
-  uuid: c9167e7e-44b0-0001-a5ac-8b81c95bef6e
+  uuid: 22d00afb-5cfd-0001-b0f1-f5905bd9b6af
   udp: true
   tls: true
   servername: bioton-trade.ru
-  client-fingerprint: firefox
+  client-fingerprint: android
   alpn:
   - http/1.1
   network: ws
@@ -278,7 +357,85 @@ proxies:
     path: /session-ws
     headers:
       Host: fade.api.14887277.xyz
-- name: '🇵🇱[Bomzh]Poland #1'
+- name: '🇵🇱[Bomzh]Poland #3'
+  type: vless
+  server: 185.178.208.167
+  port: 443
+  uuid: 56ec9c00-e986-0001-a896-2c0bd729f648
+  udp: true
+  tls: true
+  servername: bioton-trade.ru
+  client-fingerprint: edge
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
+- name: '🇵🇱[Bomzh]Poland #4'
+  type: vless
+  server: api.14887277.xyz
+  port: 443
+  uuid: 7d721410-cd41-0001-b60f-eb06f11b63e2
+  udp: true
+  tls: true
+  servername: bioton-trade.ru
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
+- name: '🇵🇱[Bomzh]Poland #5'
+  type: vless
+  server: api.14887277.xyz
+  port: 443
+  uuid: aaae4a69-4dfa-0001-87e7-c65107bdca05
+  udp: true
+  tls: true
+  servername: bioton-trade.ru
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
+- name: '🇵🇱[Bomzh]Poland #6'
+  type: vless
+  server: api.14887277.xyz
+  port: 443
+  uuid: dfb211d7-570e-0001-8b42-5793fa0727d6
+  udp: true
+  tls: true
+  servername: bioton-trade.ru
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
+- name: '🇵🇱[Bomzh]Poland #7'
+  type: vless
+  server: 185.178.208.167
+  port: 443
+  uuid: b647a7d8-fb99-0001-ae05-0de9add22423
+  udp: true
+  tls: true
+  servername: bioton-trade.ru
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
+- name: '🇵🇱[Bomzh]Poland #8'
   type: vless
   server: 185.178.208.167
   port: 443
@@ -294,18 +451,23 @@ proxies:
     path: /session-ws
     headers:
       Host: fade.api.14887277.xyz
-- name: '🇸🇬[Bomzh]Singapore #1'
+- name: '🇵🇱[Bomzh]Poland #9'
   type: vless
-  server: 104.17.3.81
-  port: 80
-  uuid: fdd8f4d0-4500-11ef-8227-1577c1651679
+  server: 185.178.208.167
+  port: 443
+  uuid: fdbbceee-3df4-0001-9ed9-31dfbc6500c7
   udp: true
+  tls: true
+  servername: bioton-trade.ru
+  client-fingerprint: firefox
+  alpn:
+  - http/1.1
   network: ws
   ws-opts:
-    path: /
+    path: /session-ws
     headers:
-      Host: sg-vless-ws.bypass.id
-- name: '🇸🇬[Bomzh]Singapore #2'
+      Host: fade.api.14887277.xyz
+- name: '🇸🇬[Bomzh]Singapore #1'
   type: vless
   server: 104.17.3.81
   port: 80
@@ -327,14 +489,91 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
+- name: '🇹🇭[Bomzh]Thailand #2'
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
+  udp: true
+  network: ws
+  ws-opts:
+    path: /hag
+    headers:
+      Host: dqui7e5fwurxg.cloudfront.net
 - name: '🇺🇸[Bomzh]United States #1'
+  type: vmess
+  server: 104.18.42.163
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: guanwang.awsno.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: '🇺🇸[Bomzh]United States #2'
   type: ss
   server: 68.164.50.198
   port: 44326
   cipher: 2022-blake3-aes-128-gcm
   password: 1/XJ4FuKp5cmPrP+LDvGUQ==:eTX0Gm4urgfkyrATLduUHg==
   udp: true
+- name: '🇺🇸[Bomzh]United States #3'
+  type: vless
+  server: 94.228.173.144
+  port: 39673
+  uuid: 27e9398f-9967-45e1-a4ed-c4b2aeb64f68
+  udp: true
+  flow: xtls-rprx-vision-udp443
+  tls: true
+  servername: oracle.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc
+    short-id: 89e0494514ec
+- name: '🇺🇸[Bomzh]United States #4'
+  type: vmess
+  server: 172.67.187.145
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: '🇺🇸[Bomzh]United States #5'
+  type: vmess
+  server: 188.114.99.137
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
 - name: '🌐[Bomzh]Unknown #1'
+  type: vless
+  server: 104.17.3.81
+  port: 80
+  uuid: fdd8f4d0-4500-11ef-8227-1577c1651679
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg-vless-ws.bypass.id
+- name: '🌐[Bomzh]Unknown #2'
   type: vless
   server: 104.17.3.81
   port: 80
@@ -345,17 +584,31 @@ proxies:
     path: /worryfree
     headers:
       Host: sg-vless-ws.bypass.id
+- name: '🌐[Bomzh]Unknown #3'
+  type: vless
+  server: 104.17.3.81
+  port: 80
+  uuid: fdd8f4d0-4500-11ef-8227-1577c1651679
+  udp: true
+  network: ws
+  ws-opts:
+    path: /%2Fworryfree
+    headers:
+      Host: sg-vless-ws.bypass.id
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '🇪🇬[Bomzh]Egypt #1'
   - '🇫🇮[Bomzh]Finland #1'
   - '🇫🇮[Bomzh]Finland #2'
   - '🇫🇮[Bomzh]Finland #3'
   - '🇫🇮[Bomzh]Finland #4'
   - '🇫🇮[Bomzh]Finland #5'
+  - '🇫🇮[Bomzh]Finland #6'
+  - '🇫🇮[Bomzh]Finland #7'
+  - '🇫🇮[Bomzh]Finland #8'
+  - '🇫🇮[Bomzh]Finland #9'
   - '🇩🇪[Bomzh]Germany #1'
   - '🇩🇪[Bomzh]Germany #2'
   - '🇩🇪[Bomzh]Germany #3'
@@ -373,25 +626,43 @@ proxy-groups:
   - '🇩🇪[Bomzh]Germany #15'
   - '🇩🇪[Bomzh]Germany #16'
   - '🇭🇰[Bomzh]Hong Kong #1'
+  - '🇮🇩[Bomzh]Indonesia #1'
+  - '🇮🇪[Bomzh]Ireland #1'
   - '🇳🇱[Bomzh]Netherlands #1'
   - '🇳🇱[Bomzh]Netherlands #2'
   - '🇳🇱[Bomzh]Netherlands #3'
-  - '🇳🇱[Bomzh]Netherlands #4'
   - '🇵🇱[Bomzh]Poland #1'
+  - '🇵🇱[Bomzh]Poland #2'
+  - '🇵🇱[Bomzh]Poland #3'
+  - '🇵🇱[Bomzh]Poland #4'
+  - '🇵🇱[Bomzh]Poland #5'
+  - '🇵🇱[Bomzh]Poland #6'
+  - '🇵🇱[Bomzh]Poland #7'
+  - '🇵🇱[Bomzh]Poland #8'
+  - '🇵🇱[Bomzh]Poland #9'
   - '🇸🇬[Bomzh]Singapore #1'
-  - '🇸🇬[Bomzh]Singapore #2'
   - '🇹🇭[Bomzh]Thailand #1'
+  - '🇹🇭[Bomzh]Thailand #2'
   - '🇺🇸[Bomzh]United States #1'
+  - '🇺🇸[Bomzh]United States #2'
+  - '🇺🇸[Bomzh]United States #3'
+  - '🇺🇸[Bomzh]United States #4'
+  - '🇺🇸[Bomzh]United States #5'
   - '🌐[Bomzh]Unknown #1'
+  - '🌐[Bomzh]Unknown #2'
+  - '🌐[Bomzh]Unknown #3'
 - name: AUTO
   type: url-test
   proxies:
-  - '🇪🇬[Bomzh]Egypt #1'
   - '🇫🇮[Bomzh]Finland #1'
   - '🇫🇮[Bomzh]Finland #2'
   - '🇫🇮[Bomzh]Finland #3'
   - '🇫🇮[Bomzh]Finland #4'
   - '🇫🇮[Bomzh]Finland #5'
+  - '🇫🇮[Bomzh]Finland #6'
+  - '🇫🇮[Bomzh]Finland #7'
+  - '🇫🇮[Bomzh]Finland #8'
+  - '🇫🇮[Bomzh]Finland #9'
   - '🇩🇪[Bomzh]Germany #1'
   - '🇩🇪[Bomzh]Germany #2'
   - '🇩🇪[Bomzh]Germany #3'
@@ -409,16 +680,31 @@ proxy-groups:
   - '🇩🇪[Bomzh]Germany #15'
   - '🇩🇪[Bomzh]Germany #16'
   - '🇭🇰[Bomzh]Hong Kong #1'
+  - '🇮🇩[Bomzh]Indonesia #1'
+  - '🇮🇪[Bomzh]Ireland #1'
   - '🇳🇱[Bomzh]Netherlands #1'
   - '🇳🇱[Bomzh]Netherlands #2'
   - '🇳🇱[Bomzh]Netherlands #3'
-  - '🇳🇱[Bomzh]Netherlands #4'
   - '🇵🇱[Bomzh]Poland #1'
+  - '🇵🇱[Bomzh]Poland #2'
+  - '🇵🇱[Bomzh]Poland #3'
+  - '🇵🇱[Bomzh]Poland #4'
+  - '🇵🇱[Bomzh]Poland #5'
+  - '🇵🇱[Bomzh]Poland #6'
+  - '🇵🇱[Bomzh]Poland #7'
+  - '🇵🇱[Bomzh]Poland #8'
+  - '🇵🇱[Bomzh]Poland #9'
   - '🇸🇬[Bomzh]Singapore #1'
-  - '🇸🇬[Bomzh]Singapore #2'
   - '🇹🇭[Bomzh]Thailand #1'
+  - '🇹🇭[Bomzh]Thailand #2'
   - '🇺🇸[Bomzh]United States #1'
+  - '🇺🇸[Bomzh]United States #2'
+  - '🇺🇸[Bomzh]United States #3'
+  - '🇺🇸[Bomzh]United States #4'
+  - '🇺🇸[Bomzh]United States #5'
   - '🌐[Bomzh]Unknown #1'
+  - '🌐[Bomzh]Unknown #2'
+  - '🌐[Bomzh]Unknown #3'
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
