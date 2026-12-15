@@ -1,97 +1,31 @@
 proxies:
+- name: '🇦🇹[Bomzh]Austria #1'
+  type: vless
+  server: 50.7.115.36
+  port: 443
+  uuid: 2305e0ff-a503-45dd-95ec-486535b03dd0
+  udp: true
+  flow: xtls-rprx-vision-udp443
+  tls: true
+  servername: api.erlenwiese.top
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: a8
 - name: '🇫🇮[Bomzh]Finland #1'
   type: vless
-  server: 37.139.40.128
-  port: 443
-  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  server: 82.24.145.146
+  port: 25346
+  uuid: eb49d7c0-b97f-470a-86eb-323587467980
   udp: true
+  flow: xtls-rprx-vision-udp443
   tls: true
-  servername: notes128.gazette.help
-  client-fingerprint: edge
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /api/notes/v128-fi
-    headers:
-      Host: notes128.gazette.help
+  servername: cdn-fi.floweb.club
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 9QqUN8qVyrxdgyhtMiD_-H9NO7iTTMi9y7mG1OmNv1w
+    short-id: f4b172a5760c2a5a
 - name: '🇩🇪[Bomzh]Germany #1'
-  type: vless
-  server: 31.177.111.127
-  port: 443
-  uuid: 79a7fdb0-0897-4319-978b-c782620e45ef
-  udp: true
-  tls: true
-  servername: 31.177.111.127
-  client-fingerprint: firefox
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /static/events/91b3d224a202/
-    headers:
-      Host: 31.177.111.127
-- name: '🇩🇪[Bomzh]Germany #2'
-  type: vless
-  server: c624e4g.de22.hopnode.icu
-  port: 443
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  udp: true
-  tls: true
-  servername: c624e4g.de22.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: qZIL43kCkh-WichXervj5xEtf9lvA6b3h_QnEajANAg
-    short-id: c65dcdc7948e0259
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 475640fa45ba
-- name: '🇩🇪[Bomzh]Germany #3'
-  type: vless
-  server: 87.242.94.133
-  port: 444
-  uuid: c09ebee3-9f9d-4262-bb7b-81a1c9d508d9
-  udp: true
-  tls: true
-  servername: brightdesk.videoclothing.xyz
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: white14-grpc-test
-- name: '🇩🇪[Bomzh]Germany #4'
-  type: ss
-  server: 63.34.20.109
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
-- name: '🇩🇪[Bomzh]Germany #5'
-  type: vless
-  server: 92.118.190.222
-  port: 443
-  uuid: 7e2244d2-ff3c-4c93-b267-4aa52b31df2c
-  udp: true
-  flow: xtls-rprx-vision-udp443
-  tls: true
-  servername: germany.avara.fit
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: -jdqVd5ghT8RpV2UE7wQP2nGTK1wJBvbPFD4fPOVZhM
-    short-id: ''
-- name: '🇩🇪[Bomzh]Germany #6'
-  type: vless
-  server: 78.47.57.251
-  port: 443
-  uuid: df51af29-7422-4aa7-84ce-6b3a02f06572
-  udp: true
-  flow: xtls-rprx-vision-udp443
-  tls: true
-  servername: www.asus.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
-    short-id: a7eaa85e1caf87f3
-- name: '🇩🇪[Bomzh]Germany #7'
   type: vless
   server: 31.76.249.241
   port: 443
@@ -104,9 +38,26 @@ proxies:
   reality-opts:
     public-key: pJpaRasoceUeRDJTXEZNnKT3yW5IocPXudB_B7_rBR0
     short-id: 4fa44664f6a566d3
-- name: '🇩🇪[Bomzh]Germany #8'
+- name: '🇩🇪[Bomzh]Germany #2'
+  type: ss
+  server: 52.17.41.3
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- name: '🇩🇪[Bomzh]Germany #3'
   type: vless
-  server: 82.24.145.148
+  server: 91.107.190.225
+  port: 443
+  uuid: 109fe686-024c-48cf-8f74-6a8e938a0464
+  udp: true
+  flow: xtls-rprx-vision-udp443
+  tls: true
+  servername: 24c-48cf-8-de-d.vitaminp.ir
+  client-fingerprint: chrome
+- name: '🇩🇪[Bomzh]Germany #4'
+  type: vless
+  server: 71b840t.de40.hopnode.icu
   port: 443
   uuid: a083b3b6-40b2-4e56-9a3d-dec544126d22
   udp: true
@@ -116,14 +67,19 @@ proxies:
   reality-opts:
     public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
     short-id: e572b6579ea525d4
-- name: '🇩🇪[Bomzh]Germany #9'
-  type: ss
-  server: 52.17.41.3
+- name: '🇩🇪[Bomzh]Germany #5'
+  type: vless
+  server: 33999at.de22.hopnode.icu
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
   udp: true
-- name: '🇩🇪[Bomzh]Germany #10'
+  flow: xtls-rprx-vision-udp443
+  tls: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+    short-id: 217d9020b82aa769
+- name: '🇩🇪[Bomzh]Germany #6'
   type: vless
   server: 92.6.221.155
   port: 26261
@@ -136,178 +92,163 @@ proxies:
   reality-opts:
     public-key: w-7Zi8h9ZuTV9WKJdWr5x1HkOQWnrBorOqJIdgNsHRg
     short-id: ''
-- name: '🇩🇪[Bomzh]Germany #11'
+- name: '🇩🇪[Bomzh]Germany #7'
+  type: ss
+  server: 51.44.165.46
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+- name: '🇩🇪[Bomzh]Germany #8'
   type: ss
   server: 3.252.189.28
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
+- name: '🇩🇪[Bomzh]Germany #9'
+  type: vless
+  server: 2.28.112.108
+  port: 443
+  uuid: 2f96b2b2-a5f5-417b-a5c5-77e106abcd02
+  udp: true
+  tls: true
+  servername: static.108.112.28.2.clients.your-server.de
+  client-fingerprint: firefox
+- name: '🇩🇪[Bomzh]Germany #10'
+  type: ss
+  server: 158.173.196.73
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇩🇪[Bomzh]Germany #11'
+  type: ss
+  server: 63.34.20.109
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
 - name: '🇩🇪[Bomzh]Germany #12'
-  type: ss
-  server: gnn3.zarinz.space
-  port: 2057
-  cipher: chacha20-ietf-poly1305
-  password: iMHoVqaIC8K2v6EwQEaSaD56hPrv4vK_
-  udp: true
-- name: '🇩🇪[Bomzh]Germany #13'
-  type: ss
-  server: ippppp-286262626---------------101010101.kafsh-topakin.ir
-  port: 48768
-  cipher: aes-128-gcm
-  password: 5hZKc+RN7pHbhXdHmbo9/Fmhbeb9RFBjeCU1yvUirss=
-  udp: true
-- name: '🇩🇪[Bomzh]Germany #14'
-  type: ss
-  server: 78.157.60.154
-  port: 2057
-  cipher: chacha20-ietf-poly1305
-  password: iMHoVqaIC8K2v6EwQEaSaD56hPrv4vK_
-  udp: true
-- name: '🇩🇪[Bomzh]Germany #15'
-  type: vless
-  server: 87.242.94.133
-  port: 444
-  uuid: 92743f9b-cfcc-48f1-a86c-2f2d3c1bddbc
-  udp: true
-  tls: true
-  servername: brightdesk.videoclothing.xyz
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: white14-grpc-test
-- name: '🇩🇪[Bomzh]Germany #16'
-  type: vless
-  server: 87.242.94.133
-  port: 444
-  uuid: a47c62ab-d9ed-41e8-9dc2-a1591376222a
-  udp: true
-  tls: true
-  servername: brightdesk.videoclothing.xyz
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: white14-grpc-test
-- name: '🇩🇪[Bomzh]Germany #17'
   type: ss
   server: 13.38.80.102
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #18'
+- name: '🇩🇪[Bomzh]Germany #13'
   type: ss
   server: 15.224.211.68
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #19'
+- name: '🇩🇪[Bomzh]Germany #14'
   type: ss
   server: 51.44.165.5
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #20'
+- name: '🇩🇪[Bomzh]Germany #15'
   type: ss
   server: 176.34.148.10
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #21'
+- name: '🇩🇪[Bomzh]Germany #16'
   type: ss
   server: 176.34.154.74
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #22'
+- name: '🇩🇪[Bomzh]Germany #17'
   type: ss
   server: 3.250.11.235
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #23'
+- name: '🇩🇪[Bomzh]Germany #18'
   type: ss
   server: 3.251.91.162
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #24'
+- name: '🇩🇪[Bomzh]Germany #19'
   type: ss
   server: 34.249.141.121
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #25'
+- name: '🇩🇪[Bomzh]Germany #20'
+  type: ss
+  server: 34.250.250.116
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- name: '🇩🇪[Bomzh]Germany #21'
   type: ss
   server: 34.252.7.10
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #26'
+- name: '🇩🇪[Bomzh]Germany #22'
   type: ss
   server: 34.253.233.209
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #27'
+- name: '🇩🇪[Bomzh]Germany #23'
   type: ss
   server: 54.154.253.88
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #28'
+- name: '🇩🇪[Bomzh]Germany #24'
   type: ss
   server: 54.170.182.41
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #29'
+- name: '🇩🇪[Bomzh]Germany #25'
   type: ss
   server: 54.246.13.192
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #30'
+- name: '🇩🇪[Bomzh]Germany #26'
   type: ss
   server: 54.247.227.7
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #31'
+- name: '🇩🇪[Bomzh]Germany #27'
   type: ss
   server: 18.159.62.26
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #32'
+- name: '🇩🇪[Bomzh]Germany #28'
   type: ss
   server: 18.184.73.95
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: '🇩🇪[Bomzh]Germany #33'
-  type: ss
-  server: 18.185.88.19
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: '🇩🇪[Bomzh]Germany #34'
+- name: '🇩🇪[Bomzh]Germany #29'
   type: ss
   server: 3.79.231.35
   port: 443
@@ -327,18 +268,26 @@ proxies:
     path: 08d8a02f-115b-484b-8055-14983e4add13-vm
     headers:
       Host: cf5.634193.xyz
-- name: '🇱🇹[Bomzh]Lithuania #1'
-  type: vless
-  server: 82.24.145.123
-  port: 443
-  uuid: 98ee4378-7ea1-4578-ba6d-c3bbe1d615bb
+- name: '🇯🇵[Bomzh]Japan #2'
+  type: vmess
+  server: saas.sin.fan
+  port: 80
+  uuid: 08d8a02f-115b-484b-8055-14983e4add13
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
-  servername: ac41bet.lt1.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI
-    short-id: 392a64e80208ccbf
+  network: ws
+  ws-opts:
+    path: 08d8a02f-115b-484b-8055-14983e4add13-vm
+    headers:
+      Host: cf5.634193.xyz
+- name: '🇯🇵[Bomzh]Japan #3'
+  type: ss
+  server: 136.176.200.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: '🇲🇾[Bomzh]Malaysia #1'
   type: ss
   server: 47.81.145.184
@@ -348,46 +297,7 @@ proxies:
   udp: true
 - name: '🇳🇱[Bomzh]Netherlands #1'
   type: vless
-  server: 50.7.176.65
-  port: 443
-  uuid: 3a308c69-233d-4f01-95cb-e9a3e394ee5f
-  udp: true
-  flow: xtls-rprx-vision-udp443
-  tls: true
-  servername: smart2.khinikadze.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8
-    short-id: ''
-- name: '🇳🇱[Bomzh]Netherlands #2'
-  type: vless
-  server: 50.7.176.65
-  port: 443
-  uuid: b341c4f6-d1e1-498c-a814-92d739c80bd2
-  udp: true
-  flow: xtls-rprx-vision-udp443
-  tls: true
-  servername: smart2.khinikadze.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8
-    short-id: ''
-- name: '🇳🇱[Bomzh]Netherlands #3'
-  type: vless
-  server: 45.82.65.163
-  port: 443
-  uuid: 453f9a69-1627-4379-83a1-3ed6878b957f
-  udp: true
-  flow: xtls-rprx-vision-udp443
-  tls: true
-  servername: client-jfs99cgk.flyserv.xyz
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: EBISh6QAVskJ_nvet-Qio9jS2yqxe9de6GMScYlbjhI
-    short-id: 226509f017e4c36d
-- name: '🇳🇱[Bomzh]Netherlands #4'
-  type: vless
-  server: 82.24.145.162
+  server: 109.66.98.189
   port: 443
   uuid: 737c406f-15f4-452d-9929-76aabe2ff69c
   udp: true
@@ -398,23 +308,79 @@ proxies:
   reality-opts:
     public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
     short-id: 9efb5271d6c5a1c1
-- name: '🇵🇱[Bomzh]Poland #1'
+- name: '🇳🇱[Bomzh]Netherlands #2'
   type: vless
-  server: 81.94.148.76
+  server: 50.7.176.65
   port: 443
-  uuid: 79a7fdb0-0897-4319-978b-c782620e45ef
+  uuid: b341c4f6-d1e1-498c-a814-92d739c80bd2
+  udp: true
+  flow: xtls-rprx-vision-udp443
+  tls: true
+  servername: smart2.khinikadze.com
+  client-fingerprint: qq
+  reality-opts:
+    public-key: lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8
+    short-id: ''
+- name: '🇳🇱[Bomzh]Netherlands #3'
+  type: vless
+  server: 55661dt.nl15.fenwould.pics
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   udp: true
   tls: true
-  servername: 81.94.148.76
+  servername: 55661dt.nl15.fenwould.pics
   client-fingerprint: firefox
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /useraction/metrics/7d59a48ab1bc/
-    headers:
-      Host: 81.94.148.76
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+- name: '🇳🇱[Bomzh]Netherlands #4'
+  type: vless
+  server: 165.231.104.221
+  port: 8443
+  uuid: 3b8de11f-d1d3-427d-9cee-62c23b342767
+  udp: true
+  flow: xtls-rprx-vision-udp443
+  tls: true
+  servername: admin.adhara.gripe
+  client-fingerprint: firefox
+- name: '🇳🇱[Bomzh]Netherlands #5'
+  type: vless
+  server: 165.231.104.221
+  port: 8443
+  uuid: f2808d21-80c7-4712-90bc-ab4a6309a978
+  udp: true
+  flow: xtls-rprx-vision-udp443
+  tls: true
+  servername: api.adhara.gripe
+  client-fingerprint: firefox
+- name: '🇵🇱[Bomzh]Poland #1'
+  type: vless
+  server: bcfac2g.pl4.fernpath.top
+  port: 443
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  udp: true
+  tls: true
+  servername: bcfac2g.pl4.fernpath.top
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY
+    short-id: ed2826587d6cd9a7
+  network: grpc
+  grpc-opts:
+    grpc-service-name: a3bc68a87656
 - name: '🇵🇱[Bomzh]Poland #2'
+  type: vless
+  server: 3642abt.pl4.fernpath.top
+  port: 443
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  udp: true
+  tls: true
+  servername: 3642abt.pl4.fernpath.top
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
+    short-id: 1fd40b10222db7e5
+- name: '🇵🇱[Bomzh]Poland #3'
   type: vless
   server: 109.66.98.220
   port: 443
@@ -427,30 +393,7 @@ proxies:
   reality-opts:
     public-key: zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA
     short-id: ade1cf236f098397
-- name: '🇵🇱[Bomzh]Poland #3'
-  type: vless
-  server: 83.168.122.242
-  port: 443
-  uuid: 3328f319-dc53-4d89-99b7-fa3168382aad
-  udp: true
-  flow: xtls-rprx-vision-udp443
-  tls: true
-  servername: pine-cabinet-l26.river-fishing.org
-  client-fingerprint: firefox
 - name: '🇵🇱[Bomzh]Poland #4'
-  type: vless
-  server: 82.24.145.177
-  port: 443
-  uuid: 294fac92-5925-4c67-b660-5b7f0a58320f
-  udp: true
-  flow: xtls-rprx-vision-udp443
-  tls: true
-  servername: 6a64d6t.pl1.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA
-    short-id: ade1cf236f098397
-- name: '🇵🇱[Bomzh]Poland #5'
   type: vless
   server: 82.24.145.177
   port: 443
@@ -463,7 +406,7 @@ proxies:
   reality-opts:
     public-key: zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA
     short-id: ade1cf236f098397
-- name: '🇵🇱[Bomzh]Poland #6'
+- name: '🇵🇱[Bomzh]Poland #5'
   type: vless
   server: 82.24.145.177
   port: 443
@@ -484,7 +427,7 @@ proxies:
   udp: true
   network: ws
   ws-opts:
-    path: /
+    path: //worryfree
     headers:
       Host: sg-vless-ws.bypass.id
 - name: '🇸🇬[Bomzh]Singapore #2'
@@ -498,7 +441,69 @@ proxies:
     path: /worryfree
     headers:
       Host: sg-vless-ws.bypass.id
+- name: '🇹🇭[Bomzh]Thailand #1'
+  type: vmess
+  server: 8.213.215.69
+  port: 53612
+  uuid: 7128f6c8-785b-4b6e-ea19-c54334e36341
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /111
 - name: '🇺🇸[Bomzh]United States #1'
+  type: vmess
+  server: 192.204.51.69
+  port: 37555
+  uuid: 9fe7c766-6bb7-40b2-d53a-3f8209c11722
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+- name: '🇺🇸[Bomzh]United States #2'
+  type: ss
+  server: 47.77.202.107
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
+  udp: true
+- name: '🇺🇸[Bomzh]United States #3'
+  type: vmess
+  server: 192.204.51.69
+  port: 38623
+  uuid: 3b3cde30-3d3f-4770-ba41-55843ac5ff75
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: '🇺🇸[Bomzh]United States #4'
+  type: ss
+  server: 47.77.192.143
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
+  udp: true
+- name: '🇺🇸[Bomzh]United States #5'
+  type: ss
+  server: 54.217.18.186
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- name: '🇺🇸[Bomzh]United States #6'
+  type: vmess
+  server: 192.204.51.69
+  port: 55719
+  uuid: 3fc9022e-5340-4620-ce31-ac4341dfea50
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+- name: '🇺🇸[Bomzh]United States #7'
   type: vmess
   server: 104.18.37.116
   port: 80
@@ -511,72 +516,9 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: '🇺🇸[Bomzh]United States #2'
-  type: ss
-  server: 47.77.202.107
-  port: 443
-  cipher: aes-256-cfb
-  password: amazonskr05
-  udp: true
-- name: '🇺🇸[Bomzh]United States #3'
-  type: vless
-  server: cdn-usa.peregrine-sub.net
-  port: 25323
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  udp: true
-  flow: xtls-rprx-vision-udp443
-  tls: true
-  servername: cdn-usa.peregrine-sub.net
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4
-    short-id: 9b4f3c3936a17085
-- name: '🇺🇸[Bomzh]United States #4'
-  type: vmess
-  server: 192.204.51.69
-  port: 37555
-  uuid: 9fe7c766-6bb7-40b2-d53a-3f8209c11722
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-- name: '🇺🇸[Bomzh]United States #5'
-  type: vmess
-  server: 157.254.227.206
-  port: 443
-  uuid: 3b695c5b-cb28-4bb2-9b2e-4e1daddf6151
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xsj005-10.facai2024.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /3b695c5b-cb28-
-- name: '🇺🇸[Bomzh]United States #6'
-  type: ss
-  server: 47.77.192.143
-  port: 443
-  cipher: aes-256-cfb
-  password: amazonskr05
-  udp: true
-- name: '🇺🇸[Bomzh]United States #7'
-  type: vmess
-  server: 192.204.51.69
-  port: 55719
-  uuid: 3fc9022e-5340-4620-ce31-ac4341dfea50
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
 - name: '🇺🇸[Bomzh]United States #8'
   type: vmess
-  server: 104.21.0.1
+  server: cf.0sm.com
   port: 80
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -615,19 +557,6 @@ proxies:
       Host: vmess.lbw666.dpdns.org
 - name: '🇺🇸[Bomzh]United States #11'
   type: vmess
-  server: 172.67.187.145
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: '🇺🇸[Bomzh]United States #12'
-  type: vmess
   server: 188.114.99.137
   port: 80
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
@@ -639,35 +568,12 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: '🌐[Bomzh]Unknown #1'
-  type: vmess
-  server: cf.0sm.com
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: '🌐[Bomzh]Unknown #2'
-  type: vless
-  server: 104.17.3.81
-  port: 80
-  uuid: fdd8f4d0-4500-11ef-8227-1577c1651679
-  udp: true
-  network: ws
-  ws-opts:
-    path: /%2Fworryfree
-    headers:
-      Host: sg-vless-ws.bypass.id
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
+  - '🇦🇹[Bomzh]Austria #1'
   - '🇫🇮[Bomzh]Finland #1'
   - '🇩🇪[Bomzh]Germany #1'
   - '🇩🇪[Bomzh]Germany #2'
@@ -698,26 +604,23 @@ proxy-groups:
   - '🇩🇪[Bomzh]Germany #27'
   - '🇩🇪[Bomzh]Germany #28'
   - '🇩🇪[Bomzh]Germany #29'
-  - '🇩🇪[Bomzh]Germany #30'
-  - '🇩🇪[Bomzh]Germany #31'
-  - '🇩🇪[Bomzh]Germany #32'
-  - '🇩🇪[Bomzh]Germany #33'
-  - '🇩🇪[Bomzh]Germany #34'
   - '🇯🇵[Bomzh]Japan #1'
-  - '🇱🇹[Bomzh]Lithuania #1'
+  - '🇯🇵[Bomzh]Japan #2'
+  - '🇯🇵[Bomzh]Japan #3'
   - '🇲🇾[Bomzh]Malaysia #1'
   - '🇳🇱[Bomzh]Netherlands #1'
   - '🇳🇱[Bomzh]Netherlands #2'
   - '🇳🇱[Bomzh]Netherlands #3'
   - '🇳🇱[Bomzh]Netherlands #4'
+  - '🇳🇱[Bomzh]Netherlands #5'
   - '🇵🇱[Bomzh]Poland #1'
   - '🇵🇱[Bomzh]Poland #2'
   - '🇵🇱[Bomzh]Poland #3'
   - '🇵🇱[Bomzh]Poland #4'
   - '🇵🇱[Bomzh]Poland #5'
-  - '🇵🇱[Bomzh]Poland #6'
   - '🇸🇬[Bomzh]Singapore #1'
   - '🇸🇬[Bomzh]Singapore #2'
+  - '🇹🇭[Bomzh]Thailand #1'
   - '🇺🇸[Bomzh]United States #1'
   - '🇺🇸[Bomzh]United States #2'
   - '🇺🇸[Bomzh]United States #3'
@@ -729,12 +632,10 @@ proxy-groups:
   - '🇺🇸[Bomzh]United States #9'
   - '🇺🇸[Bomzh]United States #10'
   - '🇺🇸[Bomzh]United States #11'
-  - '🇺🇸[Bomzh]United States #12'
-  - '🌐[Bomzh]Unknown #1'
-  - '🌐[Bomzh]Unknown #2'
 - name: AUTO
   type: url-test
   proxies:
+  - '🇦🇹[Bomzh]Austria #1'
   - '🇫🇮[Bomzh]Finland #1'
   - '🇩🇪[Bomzh]Germany #1'
   - '🇩🇪[Bomzh]Germany #2'
@@ -765,26 +666,23 @@ proxy-groups:
   - '🇩🇪[Bomzh]Germany #27'
   - '🇩🇪[Bomzh]Germany #28'
   - '🇩🇪[Bomzh]Germany #29'
-  - '🇩🇪[Bomzh]Germany #30'
-  - '🇩🇪[Bomzh]Germany #31'
-  - '🇩🇪[Bomzh]Germany #32'
-  - '🇩🇪[Bomzh]Germany #33'
-  - '🇩🇪[Bomzh]Germany #34'
   - '🇯🇵[Bomzh]Japan #1'
-  - '🇱🇹[Bomzh]Lithuania #1'
+  - '🇯🇵[Bomzh]Japan #2'
+  - '🇯🇵[Bomzh]Japan #3'
   - '🇲🇾[Bomzh]Malaysia #1'
   - '🇳🇱[Bomzh]Netherlands #1'
   - '🇳🇱[Bomzh]Netherlands #2'
   - '🇳🇱[Bomzh]Netherlands #3'
   - '🇳🇱[Bomzh]Netherlands #4'
+  - '🇳🇱[Bomzh]Netherlands #5'
   - '🇵🇱[Bomzh]Poland #1'
   - '🇵🇱[Bomzh]Poland #2'
   - '🇵🇱[Bomzh]Poland #3'
   - '🇵🇱[Bomzh]Poland #4'
   - '🇵🇱[Bomzh]Poland #5'
-  - '🇵🇱[Bomzh]Poland #6'
   - '🇸🇬[Bomzh]Singapore #1'
   - '🇸🇬[Bomzh]Singapore #2'
+  - '🇹🇭[Bomzh]Thailand #1'
   - '🇺🇸[Bomzh]United States #1'
   - '🇺🇸[Bomzh]United States #2'
   - '🇺🇸[Bomzh]United States #3'
@@ -796,9 +694,6 @@ proxy-groups:
   - '🇺🇸[Bomzh]United States #9'
   - '🇺🇸[Bomzh]United States #10'
   - '🇺🇸[Bomzh]United States #11'
-  - '🇺🇸[Bomzh]United States #12'
-  - '🌐[Bomzh]Unknown #1'
-  - '🌐[Bomzh]Unknown #2'
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
